@@ -43,7 +43,7 @@
 * Design learning resources
 * Data visualization examples
 
-*** Development**
+**Development**
 
 * Preview URLs
 * How to prepare and review PRs
