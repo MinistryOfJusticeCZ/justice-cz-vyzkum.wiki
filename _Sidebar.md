@@ -1,41 +1,38 @@
 **Product framing**
 
 * Problem statement
-* Product vision
-* User scenarios
-* What we're not trying to do
-* Product risks
-* Prioritization scale
+* Vize produktu
+* Uživatelské scénáře
+* Co nebudeme dělat
+* Rizika produktu
+* Prioritizační škála
 
-**How we work**
+**Jak pracujeme**
 
-* Joining the team
+* Přidání se k týmu
 * Onboarding checklist
-* Working as a distributed team
-* Planning and organizing our work
-* Sample retro doc
+* Retro doc ukázka
 
-**Measurement and evaluation**
+**Měření a vyhodnocování**
 
-* Goals and metrics
+* Cíle a metriky
 * Analytics
 * DAP user segments
-* User research plans & findings
+* Plány a nálezy uživatelského výzkumu
 
-**Writing & content management**
+**Psaní a řízení obsahu**
 
 * Content style guide
-* Content editing and publishing workflow
-* Publishing a blog post
-* Content audits: a (sort-of) guide
+* Upravování obsahu a publishing workflow
+* Publikování blogu
+* Audit obsahu
 
-**Design & user research processes**
+**Procesy návrhu a uživatelského výzkumu**
 
 * User centered design process
-* Research norms and processes
+* Výzkumné normy a procesy
 * Design Standards
-* Usability testing process
-* Observing user research
+* Proces testování použitelnosti
 * Design and research in the federal government
 * Shaping process
 * Design resources
@@ -43,9 +40,9 @@
 * Design learning resources
 * Data visualization examples
 
-**Development**
+**Vývoj**
 
-* Preview URLs
+* Náhled URLs
 * How to prepare and review PRs
 * Continuous integration tools
 * Releasing changes
