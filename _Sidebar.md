@@ -4,8 +4,21 @@
 * Vize produktu
 * Uživatelské scénáře
 * Co nebudeme dělat
-* Rizika produktu
+* Cíle a metriky
 * Prioritizační škála
+
+**Solution framing**
+
+* Navrhované řešení
+* Out-of-scope
+* Odmítnutá řešení
+* Dependence a rizika
+* GTM strategie
+
+**Post-launch recap**
+
+* Success reflections
+* Learnings
 
 **Jak pracujeme**
 
@@ -15,7 +28,6 @@
 
 **Měření a vyhodnocování**
 
-* Cíle a metriky
 * Analytics
 * DAP user segments
 * Plány a nálezy uživatelského výzkumu
